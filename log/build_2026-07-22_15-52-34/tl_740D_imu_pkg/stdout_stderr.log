@@ -1,0 +1,20 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/lib/tl_740D_imu_pkg/test_tl740D.py
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/launch/tl740D.launch.py
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/descriptions/urdf/tl740D_imu.urdf.xacro
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/package_run_dependencies/tl_740D_imu_pkg
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/parent_prefix_path/tl_740D_imu_pkg
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/path.sh
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/path.dsv
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.bash
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.sh
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.zsh
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.dsv
+-- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/package.dsv
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/packages/tl_740D_imu_pkg
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/cmake/tl_740D_imu_pkgConfig.cmake
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/cmake/tl_740D_imu_pkgConfig-version.cmake
+-- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/package.xml

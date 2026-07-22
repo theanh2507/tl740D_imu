@@ -1,0 +1,67 @@
+[0.011s] Invoking command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/theanh/Robot_Project/Testing/test_imu_ws/src/tl_740D_imu_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg
+[0.070s] -- The C compiler identification is GNU 11.4.0
+[0.126s] -- The CXX compiler identification is GNU 11.4.0
+[0.134s] -- Detecting C compiler ABI info
+[0.210s] -- Detecting C compiler ABI info - done
+[0.218s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.218s] -- Detecting C compile features
+[0.218s] -- Detecting C compile features - done
+[0.221s] -- Detecting CXX compiler ABI info
+[0.312s] -- Detecting CXX compiler ABI info - done
+[0.319s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.320s] -- Detecting CXX compile features
+[0.320s] -- Detecting CXX compile features - done
+[0.325s] -- Found ament_cmake: 1.3.14 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.484s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.541s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.604s] -- Found rclpy: 3.3.21 (/opt/ros/humble/share/rclpy/cmake)
+[0.608s] -- Found rclcpp: 16.0.19 (/opt/ros/humble/share/rclcpp/cmake)
+[0.679s] -- Found rosidl_generator_c: 3.1.8 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.689s] -- Found rosidl_adapter: 3.1.8 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.704s] -- Found rosidl_generator_cpp: 3.1.8 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.723s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.747s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.814s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.820s] -- Found rmw_fastrtps_cpp: 6.2.10 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.946s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[0.988s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.048s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.064s] -- Looking for pthread.h
+[1.145s] -- Looking for pthread.h - found
+[1.145s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.227s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.228s] -- Found Threads: TRUE  
+[1.291s] -- Found ament_lint_auto: 0.12.15 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.339s] WARNING: Package name "tl_740D_imu_pkg" does not follow the naming conventions. It should start with a lower case letter and only contain lower case letters, digits, underscores, and dashes.
+[1.382s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.383s] -- Added test 'lint_cmake' to check CMake code style
+[1.384s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.385s] -- Added test 'xmllint' to check XML markup files
+[1.387s] -- Configuring done
+[1.393s] -- Generating done
+[1.396s] -- Build files have been written to: /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg
+[1.407s] Invoked command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/theanh/Robot_Project/Testing/test_imu_ws/src/tl_740D_imu_pkg -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg
+[1.409s] Invoking command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg -- -j15 -l15
+[1.458s] Invoked command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg -- -j15 -l15
+[1.468s] Invoking command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg
+[1.476s] -- Install configuration: ""
+[1.477s] -- Execute custom install script
+[1.477s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/lib/tl_740D_imu_pkg/test_tl740D.py
+[1.488s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/launch/tl740D.launch.py
+[1.499s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/descriptions/urdf/tl740D_imu.urdf.xacro
+[1.509s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/package_run_dependencies/tl_740D_imu_pkg
+[1.519s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/parent_prefix_path/tl_740D_imu_pkg
+[1.531s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/ament_prefix_path.sh
+[1.542s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/ament_prefix_path.dsv
+[1.552s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/path.sh
+[1.562s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/path.dsv
+[1.572s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.bash
+[1.583s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.sh
+[1.593s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.zsh
+[1.604s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.dsv
+[1.614s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/package.dsv
+[1.624s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/packages/tl_740D_imu_pkg
+[1.636s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/cmake/tl_740D_imu_pkgConfig.cmake
+[1.648s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/cmake/tl_740D_imu_pkgConfig-version.cmake
+[1.659s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/package.xml
+[1.672s] Invoked command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg

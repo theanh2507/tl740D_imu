@@ -1,0 +1,24 @@
+[0.014s] Invoking command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg -- -j15 -l15
+[0.062s] Invoked command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg -- -j15 -l15
+[0.073s] Invoking command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg
+[0.081s] -- Install configuration: ""
+[0.081s] -- Execute custom install script
+[0.082s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/lib/tl_740D_imu_pkg/test_tl740D.py
+[0.082s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/launch/tl740D.launch.py
+[0.082s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/descriptions/urdf/tl740D_imu.urdf.xacro
+[0.082s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/package_run_dependencies/tl_740D_imu_pkg
+[0.083s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/parent_prefix_path/tl_740D_imu_pkg
+[0.083s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/ament_prefix_path.sh
+[0.083s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/ament_prefix_path.dsv
+[0.083s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/path.sh
+[0.083s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/environment/path.dsv
+[0.083s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.bash
+[0.083s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.sh
+[0.084s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.zsh
+[0.084s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/local_setup.dsv
+[0.084s] -- Symlinking: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/package.dsv
+[0.094s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/ament_index/resource_index/packages/tl_740D_imu_pkg
+[0.095s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/cmake/tl_740D_imu_pkgConfig.cmake
+[0.095s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/cmake/tl_740D_imu_pkgConfig-version.cmake
+[0.095s] -- Up-to-date symlink: /home/theanh/Robot_Project/Testing/test_imu_ws/install/tl_740D_imu_pkg/share/tl_740D_imu_pkg/package.xml
+[0.097s] Invoked command in '/home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/theanh/Robot_Project/Testing/test_imu_ws/build/tl_740D_imu_pkg
